@@ -35,7 +35,7 @@ export default function AdminLogin() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center px-4" data-testid="admin-login-page">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <img src="https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/z2hjuvad_Screenshot%202025-07-24%20173005.png" alt="ICC Logo" className="h-16 w-auto object-contain mx-auto mb-4" />
+          <img src="https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/7112geyp_Screenshot%202025-07-24%20173324.png" alt="ICC Logo" className="h-16 w-auto object-contain mx-auto mb-4" />
           <h1 className="text-2xl font-bold text-slate-950 font-['Outfit']">Admin Login</h1>
           <p className="text-sm text-slate-500 mt-1">Access the ICC admin dashboard</p>
         </div>

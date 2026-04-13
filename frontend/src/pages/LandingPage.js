@@ -14,7 +14,7 @@ import { toast } from "sonner";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 const WHATSAPP_NUMBER = "91986040933";
-const LOGO_URL = "https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/z2hjuvad_Screenshot%202025-07-24%20173005.png";
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/7112geyp_Screenshot%202025-07-24%20173324.png";
 const WHATSAPP_MSG = encodeURIComponent("Hi! I'm interested in ICC Coaching Classes. Please share details.");
 
 const fadeUp = {

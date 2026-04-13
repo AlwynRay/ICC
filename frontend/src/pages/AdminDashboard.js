@@ -97,7 +97,7 @@ export default function AdminDashboard() {
       <div className="fixed top-0 left-0 right-0 bg-white border-b border-slate-200 z-40 px-4 sm:px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img src="https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/z2hjuvad_Screenshot%202025-07-24%20173005.png" alt="ICC Logo" className="h-8 w-auto object-contain" />
+            <img src="https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/7112geyp_Screenshot%202025-07-24%20173324.png" alt="ICC Logo" className="h-8 w-auto object-contain" />
             <span className="text-slate-950 font-bold font-['Outfit']">Admin Dashboard</span>
           </div>
           <button
