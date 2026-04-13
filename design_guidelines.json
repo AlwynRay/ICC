@@ -1,0 +1,108 @@
+{
+  "project_name": "ICC (Indian Coaching Classes) Official Webpage",
+  "theme_and_archetype": {
+    "theme": "LIGHT",
+    "archetype": "Archetype 4 (Swiss & High-Contrast)",
+    "mood": "Authoritative, Premium, Results-driven",
+    "rationale": "To dominate the local coaching market, the brand must project absolute authority and clarity. A stark, clean, high-contrast layout builds trust and signifies a premium offering. 95% of UI is monochrome, color is used exclusively to guide conversion actions."
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Outfit or Cabinet Grotesk",
+      "body": "Satoshi or Manrope",
+      "banned": "Inter, Roboto, Open Sans, Lato, Syne"
+    },
+    "sizing": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-semibold",
+      "body": "text-base leading-relaxed font-medium"
+    },
+    "installation_instructions": "Add required fonts from Google Fonts or Fontsource. Configure them in tailwind.config.js."
+  },
+  "colors": {
+    "background": {
+      "primary": "bg-white",
+      "secondary": "bg-slate-50",
+      "dark_section": "bg-slate-950"
+    },
+    "text": {
+      "primary": "text-slate-950",
+      "secondary": "text-slate-600",
+      "inverse": "text-white"
+    },
+    "brand": {
+      "primary": "bg-blue-700",
+      "accent_warning": "bg-yellow-400",
+      "cta_whatsapp": "bg-[#25D366]"
+    },
+    "borders": {
+      "subtle": "border-slate-200",
+      "strong": "border-slate-900"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing (p-8 to p-16), Mobile-First, Asymmetrical tension.",
+    "bento_grid": "MODE A (Tetris Grid) for marketing. Mix col-span-4, col-span-8, row-span-2. Never fill 100% perfectly. Leave breathing room.",
+    "dashboard_grid": "MODE B (Control Room Grid) for Admin. Dense gap-4 or gap-6. Every pixel utilized.",
+    "containers": "Sections must have py-20 or py-32."
+  },
+  "surface_strategies": {
+    "header": "Crystal Glassmorphism: bg-white/70 backdrop-blur-xl backdrop-saturate-150 border-b border-white/40 shadow-sm",
+    "marketing_cards": "Flat solid background, sharp corners or max 8px radius, 1px subtle border, sharp inner contrasts. Hover: subtle lift and shadow.",
+    "dashboard_widgets": "Neumorphism mix: background matches parent perfectly, 1px border-slate-200, soft ambient shadow."
+  },
+  "components_strategy": {
+    "marketing_page": "ALWAYS use pure HTML + Tailwind CSS. Raw divs and sections for asymmetrical, overlapping layouts. DO NOT use Shadcn Card here.",
+    "dashboard_and_ai_tools": "ALWAYS use Shadcn components (Tables, Calendars, Select, Dialogs) but strip generic Vercel looks. Make them dense.",
+    "forms": "Use Shadcn Input, Form, Select for robust functionality.",
+    "data_testid": "ALL interactive and key elements MUST include a data-testid attribute in kebab-case."
+  },
+  "interactions_and_motion": {
+    "animations": "framer-motion for page entrances. Staggered fade-up. lenis for smooth momentum scrolling.",
+    "hover_states": "ALWAYS explicitly set text color on hover. Focus states must have higher contrast."
+  },
+  "icons_and_assets": {
+    "library": "lucide-react",
+    "marquee": "Use react-fast-marquee for urgency banners (e.g., 'Batch filling fast - Only 5 seats left')."
+  },
+  "media_urls": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/234a42cf-223e-4fa0-9026-56584957a81c/images/a40d485bc800499015bf81542577b4a5839a09943aa2274a7233817bbc45a25a.png",
+      "description": "Premium abstract indigo/gold architectural background for Hero section"
+    },
+    "results_trophy": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/234a42cf-223e-4fa0-9026-56584957a81c/images/e3cf6822857242106e0550817483f3776134a136ffe8dd7fc1743d27cc8662cc.png",
+      "description": "Minimalist gold trophy for Results/Achievements section"
+    },
+    "student_studying": {
+      "url": "https://images.unsplash.com/photo-1572847748080-bac263fae977?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzdHVkZW50cyUyMGNsYXNzcm9vbXxlbnwwfHx8fDE3NzYwNjU4ODZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Student in classroom, use for about or method section"
+    },
+    "testimonial_portrait_1": {
+      "url": "https://images.unsplash.com/photo-1544717305-2782549b5136?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwyfHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc2MDY1ODg2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Smiling student holding folder, testimonial 1"
+    },
+    "testimonial_portrait_2": {
+      "url": "https://images.pexels.com/photos/36623195/pexels-photo-36623195.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Student in graduation attire, testimonial 2"
+    },
+    "testimonial_portrait_3": {
+      "url": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHw0fHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc2MDY1ODg2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Student outdoors, testimonial 3"
+    }
+  },
+  "page_sections_guide": {
+    "landing_page": {
+      "hero": "H1: High-impact copy emphasizing results. Subtext: Clear UVP. Single Dominant CTA Above the Fold (WhatsApp/Call). Background: Hero image overlay bg-black/40.",
+      "pain_solution": "Bento Grid layout highlighting common student struggles vs ICC's AI-backed targeted solutions.",
+      "features": "AI Chatbot, Notes Generator, Test Papers visually distinct.",
+      "testimonials": "Use provided portrait images. Include specific results/scores. Social proof triggers.",
+      "urgency_banner": "Marquee: 'Admissions open for 2026 batches - Limited Seats'. High contrast (yellow/black)."
+    },
+    "dashboard_admin": {
+      "layout": "Technical Grid Borders. Side navigation.",
+      "content": "Stats (Students, Tests Gen, AI Chats). Forms to Generate WhatsApp/Reel scripts."
+    }
+  }
+}
