@@ -65,10 +65,21 @@ export default function LandingPage() {
     setSubmitting(true);
     try {
       await axios.post(`${API}/inquiries`, formData);
-      toast.success("Inquiry submitted! We'll contact you soon.");
+      // Build WhatsApp message with inquiry details
+      const waMsg = encodeURIComponent(
+        `New Inquiry from ICC Website:\nName: ${formData.name}\nPhone: ${formData.phone}${formData.message ? `\nMessage: ${formData.message}` : ""}`
+      );
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`, "_blank");
+      toast.success("Inquiry saved! WhatsApp opened to send details.");
       setFormData({ name: "", phone: "", message: "" });
     } catch (err) {
-      toast.error("Failed to submit. Please try WhatsApp instead.");
+      // Even if DB save fails, still open WhatsApp
+      const waMsg = encodeURIComponent(
+        `New Inquiry from ICC Website:\nName: ${formData.name}\nPhone: ${formData.phone}${formData.message ? `\nMessage: ${formData.message}` : ""}`
+      );
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`, "_blank");
+      toast.success("WhatsApp opened to send your inquiry.");
+      setFormData({ name: "", phone: "", message: "" });
     }
     setSubmitting(false);
   };
@@ -385,7 +396,11 @@ export default function LandingPage() {
                 <MessageCircle size={24} />
                 Message Us on WhatsApp
               </a>
-              <p className="mt-4 text-slate-500 text-sm">Or call directly: <a href="tel:+919860450933" className="text-yellow-400 font-semibold hover:underline">+91 98604 50933</a></p>
+              <p className="mt-4 text-slate-500 text-sm">
+                Or call directly: <a href="tel:+919860450933" className="text-yellow-400 font-semibold hover:underline">+91 98604 50933</a>
+                <span className="mx-2 text-slate-600">|</span>
+                <a href="tel:+919325041026" className="text-yellow-400 font-semibold hover:underline">+91 93250 41026</a>
+              </p>
             </motion.div>
 
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} custom={1} variants={fadeUp}>
@@ -429,9 +444,9 @@ export default function LandingPage() {
                     type="submit"
                     disabled={submitting}
                     data-testid="inquiry-submit-btn"
-                    className="w-full py-3.5 bg-blue-700 text-white font-bold rounded-lg hover:bg-blue-800 transition-colors duration-200 disabled:opacity-50 flex items-center justify-center gap-2"
+                    className="w-full py-3.5 bg-[#25D366] text-white font-bold rounded-lg hover:bg-[#1fb855] transition-colors duration-200 disabled:opacity-50 flex items-center justify-center gap-2"
                   >
-                    {submitting ? "Submitting..." : <><Send size={18} /> Submit Inquiry</>}
+                    {submitting ? "Submitting..." : <><MessageCircle size={18} /> Submit & Send via WhatsApp</>}
                   </button>
                 </div>
               </form>
@@ -464,6 +479,7 @@ export default function LandingPage() {
             <div>
               <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
               <p className="text-slate-400 text-sm mb-2">Phone: +91 98604 50933</p>
+              <p className="text-slate-400 text-sm mb-2">Phone: +91 93250 41026</p>
               <p className="text-slate-400 text-sm">Email: info@icccoaching.com</p>
             </div>
           </div>
