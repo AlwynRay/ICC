@@ -207,7 +207,17 @@ Keep answers focused and exam-oriented. Use examples where helpful."""
             chat.history.append({"role": "assistant", "content": h["content"]})
     
     user_message = UserMessage(text=req.message)
-    response = await chat.send_message(user_message)
+    
+    # Retry logic for transient LLM failures
+    response = None
+    for attempt in range(3):
+        try:
+            response = await chat.send_message(user_message)
+            break
+        except Exception as e:
+            logger.warning(f"Chat attempt {attempt+1} failed: {e}")
+            if attempt == 2:
+                raise HTTPException(status_code=503, detail="AI assistant is temporarily unavailable. Please try again.")
     
     # Store messages
     now = datetime.now(timezone.utc).isoformat()
