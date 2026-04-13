@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Menu, X, BookOpen, Brain, FileText, MessageCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919999999999";
+const WHATSAPP_NUMBER = "91986040933";
+const LOGO_URL = "https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/z2hjuvad_Screenshot%202025-07-24%20173005.png";
 const WHATSAPP_MSG = encodeURIComponent("Hi! I'm interested in ICC Coaching Classes. Please share details.");
 
 export default function Navbar({ transparent = false }) {
@@ -29,9 +30,7 @@ export default function Navbar({ transparent = false }) {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2" data-testid="nav-logo">
-            <div className="w-9 h-9 bg-blue-700 rounded-lg flex items-center justify-center">
-              <span className="text-white font-black text-sm font-['Outfit']">ICC</span>
-            </div>
+            <img src={LOGO_URL} alt="ICC Logo" className="h-10 w-auto object-contain" />
             <span className="text-slate-950 font-bold text-lg tracking-tight font-['Outfit'] hidden sm:block">
               Indian Coaching Classes
             </span>
