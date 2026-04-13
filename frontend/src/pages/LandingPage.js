@@ -13,7 +13,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import { toast } from "sonner";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
-const WHATSAPP_NUMBER = "91986040933";
+const WHATSAPP_NUMBER = "919860450933";
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/7112geyp_Screenshot%202025-07-24%20173324.png";
 const WHATSAPP_MSG = encodeURIComponent("Hi! I'm interested in ICC Coaching Classes. Please share details.");
 
@@ -427,7 +427,7 @@ export default function LandingPage() {
                 <MessageCircle size={24} />
                 Message Us on WhatsApp
               </a>
-              <p className="mt-4 text-slate-500 text-sm">Or call directly: <a href="tel:+91986040933" className="text-yellow-400 font-semibold hover:underline">+91 98604 0933</a></p>
+              <p className="mt-4 text-slate-500 text-sm">Or call directly: <a href="tel:+919860450933" className="text-yellow-400 font-semibold hover:underline">+91 98604 50933</a></p>
             </motion.div>
 
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} custom={1} variants={fadeUp}>
@@ -505,7 +505,7 @@ export default function LandingPage() {
             </div>
             <div>
               <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
-              <p className="text-slate-400 text-sm mb-2">Phone: +91 98604 0933</p>
+              <p className="text-slate-400 text-sm mb-2">Phone: +91 98604 50933</p>
               <p className="text-slate-400 text-sm">Email: info@icccoaching.com</p>
             </div>
           </div>

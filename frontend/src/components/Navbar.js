@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Menu, X, BookOpen, Brain, FileText, MessageCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "91986040933";
+const WHATSAPP_NUMBER = "919860450933";
 const LOGO_URL = "https://customer-assets.emergentagent.com/job_digital-coaching-1/artifacts/7112geyp_Screenshot%202025-07-24%20173324.png";
 const WHATSAPP_MSG = encodeURIComponent("Hi! I'm interested in ICC Coaching Classes. Please share details.");
 
