@@ -133,10 +133,9 @@ async def root():
 async def get_courses():
     return {
         "courses": [
-            {"id": "1", "name": "10th Maharashtra Board", "subjects": ["Maths", "Science", "English", "Social Science"], "batch": "2025-26", "seats": 30, "seats_left": 7, "price": "15,000/year"},
-            {"id": "2", "name": "12th Science (PCM)", "subjects": ["Physics", "Chemistry", "Maths"], "batch": "2025-26", "seats": 25, "seats_left": 4, "price": "25,000/year"},
-            {"id": "3", "name": "12th Science (PCB)", "subjects": ["Physics", "Chemistry", "Biology"], "batch": "2025-26", "seats": 25, "seats_left": 6, "price": "25,000/year"},
-            {"id": "4", "name": "JEE/NEET Foundation", "subjects": ["Physics", "Chemistry", "Maths/Bio"], "batch": "2025-26", "seats": 20, "seats_left": 3, "price": "35,000/year"},
+            {"id": "1", "name": "10th Maharashtra State Board", "subjects": ["Maths", "Science", "English", "Social Science"], "batch": "2026-27", "seats": 30, "seats_left": 7, "price": "Rs 25,000/-"},
+            {"id": "2", "name": "12th Science (PCM)", "subjects": ["Physics", "Chemistry", "Maths"], "batch": "2026-27", "seats": 25, "seats_left": 4, "price": "Rs 30,000/-"},
+            {"id": "3", "name": "12th Science (PCB)", "subjects": ["Physics", "Chemistry", "Biology"], "batch": "2026-27", "seats": 25, "seats_left": 6, "price": "Rs 30,000/-"},
         ]
     }
 

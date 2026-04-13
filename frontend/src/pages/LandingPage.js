@@ -81,7 +81,7 @@ export default function LandingPage() {
       <div className="fixed top-16 left-0 right-0 z-40 bg-yellow-400" data-testid="urgency-banner">
         <Marquee speed={50} gradient={false} className="py-1.5">
           <span className="mx-8 text-sm font-bold text-slate-950 tracking-wide font-['Outfit']">
-            ADMISSIONS OPEN FOR 2025-26 BATCHES &mdash; LIMITED SEATS AVAILABLE
+            ADMISSIONS OPEN FOR 2026-27 BATCHES &mdash; LIMITED SEATS AVAILABLE
           </span>
           <span className="mx-8 text-sm font-bold text-slate-950 tracking-wide">
             <Star size={14} className="inline -mt-0.5 mr-1" /> 95% PASS RATE &mdash; 50+ TOPPERS EVERY YEAR
@@ -363,48 +363,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section data-testid="testimonials-section" className="py-20 sm:py-32 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold text-slate-950 font-['Outfit']">
-              Real Students. Real Results.
-            </h2>
-          </motion.div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((t, i) => (
-              <motion.div
-                key={t.id}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                custom={i}
-                variants={fadeUp}
-                className="bg-slate-50 border border-slate-200 p-8 rounded-lg"
-                data-testid={`testimonial-card-${i}`}
-              >
-                <div className="flex items-center gap-1 mb-4">
-                  {[1,2,3,4,5].map(s => <Star key={s} size={16} className="text-yellow-500 fill-yellow-500" />)}
-                </div>
-                <p className="text-slate-700 leading-relaxed mb-6 italic">"{t.text}"</p>
-                <div className="flex items-center gap-4">
-                  <img
-                    src={testimonialImages[i] || testimonialImages[0]}
-                    alt={t.name}
-                    className="w-12 h-12 rounded-full object-cover"
-                  />
-                  <div>
-                    <div className="font-bold text-slate-950">{t.name}</div>
-                    <div className="text-sm text-blue-700 font-semibold">{t.score} in {t.exam}</div>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA + Contact Form */}
       <section data-testid="contact-section" className="py-20 sm:py-32 bg-slate-950">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -414,7 +372,7 @@ export default function LandingPage() {
                 Don't Let Your Child Fall Behind.
               </h2>
               <p className="text-slate-300 text-lg leading-relaxed mb-8">
-                Every day without the right coaching is a day wasted. Seats are filling fast for the 2025-26 batch.
+                Every day without the right coaching is a day wasted. Seats are filling fast for the 2026-27 batch.
                 Take the first step now.
               </p>
               <a
